@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Universidad Continental - Rediseño</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <!-- colocar logo aquí -->
+        <img src="https://marketingperu.beglobal.biz/wp-content/uploads/2025/03/logo-universidad-continental-transparente-1.png" alt="Logo Universidad Continental" class="logo me-2">
+        <span class="fw-bold">Universidad Continental</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#razones">Conócenos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#modalidades">Carreras y programas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#vida">Experiencia UC</a></li>
+          <li class="nav-item"><a class="nav-link" href="#logros">Logros</a></li>
+          <li class="nav-item"><a class="btn btn-morado ms-lg-3" href="#solicitud">Solicita información</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INICIO / CARRUSEL -->
+  <header id="inicio">
+    <div id="carouselInicio" class="carousel slide" data-bs-ride="carousel">
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="2"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="banner-principal">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-md-5 text-white">
+                  <h1 class="fw-bold">Estudia en la Universidad Continental</h1>
+                  <p>Formamos profesionales con visión innovadora, tecnológica y emprendedora.</p>
+                  <a href="#solicitud" class="btn btn-light">Conoce más aquí</a>
+                </div>
+
+                <div class="col-md-7 text-center mt-4 mt-md-0">
+                  <!-- colocar imagen del banner aquí -->
+                  <img src="https://adistancia.ucontinental.edu.pe/assets/img/titulados.webp" alt="Estudiantes Universidad Continental" class="img-fluid img-banner rounded">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="banner-principal">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-md-5 text-white">
+                  <h1 class="fw-bold">Modalidades para cada estudiante</h1>
+                  <p>Elige estudiar de forma presencial, semipresencial o a distancia.</p>
+                  <a href="#modalidades" class="btn btn-light">Ver modalidades</a>
+                </div>
+
+                <div class="col-md-7 text-center mt-4 mt-md-0">
+                  <!-- colocar imagen del banner aquí -->
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl9E5UR-Pb4vn26vNOpXFjbR9eKHNXu6ydyQ&s" alt="Modalidades de estudio" class="img-fluid img-banner rounded">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="banner-principal">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-md-5 text-white">
+                  <h1 class="fw-bold">Experiencia universitaria</h1>
+                  <p>Aprende, participa y desarrolla tus habilidades dentro y fuera de las aulas.</p>
+                  <a href="#vida" class="btn btn-light">Ver experiencia</a>
+                </div>
+
+                <div class="col-md-7 text-center mt-4 mt-md-0">
+                  <!-- colocar imagen del banner aquí -->
+                  <img src="https://estudiantes.ucontinental.edu.pe/wp-content/uploads/2021/06/aniversario-23-descubre-los-inicio-de-la-universidad.jpg" alt="Vida universitaria" class="img-fluid img-banner rounded">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselInicio" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselInicio" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- PRESENTACIÓN -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">+100 mil estudiantes confían en nuestra calidad académica</h2>
+
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p>
+            Somos una comunidad universitaria comprometida con la educación superior,
+            la innovación y el desarrollo profesional de los estudiantes.
+          </p>
+          <p>
+            Contamos con campus, programas académicos y modalidades de estudio
+            pensadas para diferentes necesidades.
+          </p>
+        </div>
+
+        <div class="col-md-6 text-center">
+          <!-- colocar imagen aquí -->
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSywgbX3TYvTTmoXKYECxyT5K3jBF6KPWZ6A&s" alt="Estudiantes en aula" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALIDADES -->
+  <section id="modalidades" class="py-5 seccion-oscura">
+    <div class="container">
+      <h2 class="text-center text-white mb-4">Elige cómo estudiar</h2>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-md-7">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card modalidad-card h-100">
+                <div class="card-body">
+                  <h5 class="fw-bold">A distancia</h5>
+                  <p>100% virtual desde donde estés y a tu ritmo.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card modalidad-card h-100">
+                <div class="card-body">
+                  <h5 class="fw-bold">Presencial</h5>
+                  <p>Clases en campus con contacto directo con docentes.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card modalidad-card h-100">
+                <div class="card-body">
+                  <h5 class="fw-bold">Semipresencial</h5>
+                  <p>Combina clases presenciales y actividades virtuales.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-4">
+            <!-- colocar imagen de estudiantes aquí -->
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlTQiyYAoQn_oyQr-eAhSGUigbrJR9_H4A0w&s" alt="Estudiantes modalidades" class="img-fluid rounded">
+          </div>
+        </div>
+
+        <div class="col-md-5">
+          <div class="card formulario-card">
+            <div class="card-body">
+              <h3 class="text-morado">Solicita información</h3>
+              <p>Tú eliges cómo estudiar</p>
+
+              <form>
+                <div class="mb-3">
+                  <label class="form-label">Modalidad de estudio</label>
+                  <select class="form-select">
+                    <option>Presencial</option>
+                    <option>Semipresencial</option>
+                    <option>A distancia</option>
+                  </select>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Nombres">
+                  </div>
+
+                  <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Apellidos">
+                  </div>
+
+                  <div class="col-md-6">
+                    <input type="date" class="form-control">
+                  </div>
+
+                  <div class="col-md-6">
+                    <input type="email" class="form-control" placeholder="Correo electrónico">
+                  </div>
+
+                  <div class="col-md-12">
+                    <input type="text" class="form-control" placeholder="Celular">
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-morado w-100 mt-4">Siguiente</button>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RAZONES -->
+  <section id="razones" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">5 razones para elegir la Universidad Continental</h2>
+
+      <div class="row align-items-center mb-5">
+        <div class="col-md-6">
+          <p>
+            La Universidad Continental ofrece una formación orientada al aprendizaje,
+            la innovación, el liderazgo y la empleabilidad.
+          </p>
+
+          <ol>
+            <li>Experiencias formativas memorables</li>
+            <li>Liderazgo y actitud emprendedora</li>
+            <li>Propuesta educativa internacional</li>
+            <li>Aprendizaje personalizado</li>
+            <li>Empleabilidad</li>
+          </ol>
+
+          <a href="#solicitud" class="btn btn-morado">Más información</a>
+        </div>
+
+        <div class="col-md-6 text-center">
+          <!-- colocar imagen aquí -->
+          <img src="https://estudiantes.ucontinental.edu.pe/wp-content/uploads/2019/02/pORTAL.jpg" alt="Razones para estudiar" class="img-fluid rounded shadow">
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card tarjeta-link h-100">
+            <!-- colocar imagen aquí -->
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj5dLwIwp0YpQndKiBRuqiUxn3wN42XgXJiQ&s" alt="Carreras y modalidades" class="card-img-top img-card">
+            <div class="card-body bg-morado text-white">
+              <h5>Carreras y modalidades</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card tarjeta-link h-100">
+            <!-- colocar imagen aquí -->
+            <img src="https://estudiantes.ucontinental.edu.pe/wp-content/uploads/2021/06/aniversario-23-descubre-los-inicio-de-la-universidad.jpg" alt="Campus Continental" class="card-img-top img-card">
+            <div class="card-body bg-morado text-white">
+              <h5>Campus Continental</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card tarjeta-link h-100">
+            <!-- colocar imagen aquí -->
+            <img src="https://scontent.flim41-1.fna.fbcdn.net/v/t39.30808-6/526200860_1204949688338959_3126816646422461551_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=100&ccb=1-7&_nc_sid=13d280&_nc_ohc=GIyGLQupEI8Q7kNvwFiquZo&_nc_oc=Adqb5Vgk0xH230mqlS0bFaB5_GM0emFkHPQru8UBMxwe6qY67i7ItwlWjkoEJkI9sJk&_nc_zt=23&_nc_ht=scontent.flim41-1.fna&_nc_gid=-ENJ6ssfg3zOgIWTNNZfsw&_nc_ss=7b289&oh=00_Af552Qrncg0r_dhMN0XrdaQkSA_BQRntRbwBfCHE7XaYLw&oe=6A0100CD" alt="Beneficios y servicios" class="card-img-top img-card">
+            <div class="card-body bg-morado text-white">
+              <h5>Beneficios y servicios</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card tarjeta-link h-100">
+            <!-- colocar imagen aquí -->
+            <img src="https://blog.continentaluniversity.us/hubfs/Contiverso-Continental-Florida-Univeristy-blog.jpg" alt="Internacionalización" class="card-img-top img-card">
+            <div class="card-body bg-morado text-white">
+              <h5>Internacionalización</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIDA ESTUDIANTIL -->
+  <section id="vida" class="py-5 fondo-franjas">
+    <div class="container">
+      <div class="vida-box p-4 p-md-5">
+        <p class="text-center mb-1">Vida Estudiantil</p>
+        <h2 class="text-center mb-4">Un día en la vida del estudiante</h2>
+
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center">
+            <!-- colocar imagen aquí -->
+            <img src="https://i.ytimg.com/vi/-uvBnNH5xrQ/maxresdefault.jpg" alt="Estudiante Universidad Continental" class="img-fluid rounded">
+          </div>
+
+          <div class="col-md-6 mt-4 mt-md-0">
+            <p>
+              Los estudiantes viven experiencias académicas, culturales y profesionales
+              que fortalecen su aprendizaje y crecimiento personal.
+            </p>
+
+            <div class="autor-box text-white p-3">
+              <h5 class="mb-0">Abigail Acosta</h5>
+              <small>Estudiante de Medicina Humana - Campus Huancayo</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGROS -->
+  <section id="logros" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-2">Logros</h2>
+      <h3 class="text-center mb-4">Calidad y prestigio Continental</h3>
+
+      <p class="text-center mb-5">
+        Nuestra calidad de enseñanza está respaldada por logros, acreditaciones y certificaciones.
+      </p>
+
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card logro-card h-100 text-center">
+            <div class="card-body">
+              <!-- colocar imagen aquí -->
+              <img src="https://i.ytimg.com/vi/Mn0tphNO2Gc/maxresdefault.jpg" alt="Acreditación" class="img-logro mb-3">
+              <p>Reconocimientos que respaldan la calidad académica.</p>
+              <a href="#" class="btn btn-morado">Más información</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card logro-card h-100 text-center">
+            <div class="card-body">
+              <!-- colocar imagen aquí -->
+              <img src="https://estudiantes.ucontinental.edu.pe/wp-content/uploads/2021/08/Screenshot_4.jpg" alt="Ranking" class="img-logro mb-3">
+              <p>Buenos resultados en aprendizaje, inclusión y empleabilidad.</p>
+              <a href="#" class="btn btn-morado">Más información</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card logro-card h-100 text-center">
+            <div class="card-body">
+              <!-- colocar imagen aquí -->
+              <img src="https://estudiantes.ucontinental.edu.pe/wp-content/uploads/2021/06/Continental-Certifica-Enfrenta-los-retos-de-la-Cuarta-Revolucion-Industrial.jpg" alt="Certificación" class="img-logro mb-3">
+              <p>Certificaciones que fortalecen la propuesta educativa.</p>
+              <a href="#" class="btn btn-morado">Más información</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card logro-card h-100 text-center">
+            <div class="card-body">
+              <!-- colocar imagen aquí -->
+              <img src="https://estudiantes.ucontinental.edu.pe/wp-content/uploads/2025/06/Acreditaciones.jpeg" alt="Acreditación internacional" class="img-logro mb-3">
+              <p>Acreditaciones internacionales para programas académicos.</p>
+              <a href="#" class="btn btn-morado">Más información</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA CONTINENTAL -->
+  <section class="py-5 experiencia">
+    <div class="container">
+      <h2 class="text-center text-white mb-4">Experiencia Continental</h2>
+
+      <p class="text-center text-white mb-5">
+        Programas de impacto, deportes, talleres, actividades culturales y oportunidades laborales.
+      </p>
+
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card experiencia-card h-100 text-center">
+            <div class="card-body">
+              <h5>Experiencia emprendedora</h5>
+              <p>Acompañamiento para lograr tus objetivos académicos.</p>
+              <a href="#" class="btn btn-morado">Más información</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card experiencia-card h-100 text-center">
+            <div class="card-body">
+              <h5>Experiencia internacional</h5>
+              <p>Conexiones con estudiantes y docentes de otros países.</p>
+              <a href="#" class="btn btn-morado">Más información</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card experiencia-card h-100 text-center">
+            <div class="card-body">
+              <h5>Experiencia universitaria</h5>
+              <p>Actividades para desarrollar habilidades y talentos.</p>
+              <a href="#" class="btn btn-morado">Más información</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card experiencia-card h-100 text-center">
+            <div class="card-body">
+              <h5>Oportunidades laborales</h5>
+              <p>Actividades para fortalecer tu empleabilidad.</p>
+              <a href="#" class="btn btn-morado">Más información</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTICIAS -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-5">
+          <h2 class="text-morado">Noticias y Eventos</h2>
+          <p>
+            Vive al máximo tu carrera universitaria y participa en eventos,
+            charlas y actividades que complementan tu formación.
+          </p>
+          <a href="#" class="btn btn-morado me-2">Ver noticias</a>
+          <a href="#" class="btn btn-outline-morado">Ver eventos</a>
+        </div>
+
+        <div class="col-md-7 mt-4 mt-md-0">
+          <div class="card noticia-card">
+            <!-- colocar imagen aquí -->
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIzsm6ZA88xA7Kj06eac-elj27GR51DAdtw&s" alt="Noticias y eventos" class="card-img-top img-noticia">
+            <div class="card-body bg-morado text-white">
+              <small>5 de mayo del 2026</small>
+              <h5 class="mt-2">
+                UC se suma a evento académico para impulsar soluciones frente a nuevos retos.
+              </h5>
+              <a href="#" class="text-white">Ver más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALOR AGREGADO -->
+  <section id="solicitud" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-3">Encuentra tu modalidad ideal</h2>
+      <p class="text-center text-muted mb-4">
+        Valor agregado: una pequeña interacción que recomienda una modalidad según tu preferencia.
+      </p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-7">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <label for="preferencia" class="form-label">¿Cómo prefieres estudiar?</label>
+
+              <select id="preferencia" class="form-select mb-3">
+                <option value="">Seleccione una opción</option>
+                <option value="presencial">Me gusta asistir al campus</option>
+                <option value="semi">Quiero combinar campus y virtual</option>
+                <option value="distancia">Prefiero estudiar desde casa</option>
+              </select>
+
+              <button id="btnModalidad" class="btn btn-morado">Mostrar recomendación</button>
+
+              <div id="resultado" class="mt-4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3">
+          <h6>Campus</h6>
+          <p>Campus Huancayo</p>
+          <p>Campus Arequipa</p>
+          <p>Campus Cusco</p>
+          <p>Campus Lima</p>
+        </div>
+
+        <div class="col-md-3">
+          <h6>Servicios</h6>
+          <p>Hub de información</p>
+          <p>Internacionalización</p>
+          <p>Investigación</p>
+          <p>Oportunidades laborales</p>
+        </div>
+
+        <div class="col-md-3">
+          <h6>Información institucional</h6>
+          <p>Conecta</p>
+          <p>Política de privacidad</p>
+          <p>Transparencia</p>
+          <p>Repositorio institucional</p>
+        </div>
+
+        <div class="col-md-3">
+          <h6>Más información</h6>
+          <p>Portal del postulante</p>
+          <p>Portal del estudiante</p>
+          <p>Portal de padres</p>
+          <p>Blog</p>
+        </div>
+      </div>
+
+      <hr>
+
+      <p class="text-center mb-0">© 2026 Rediseño académico - Universidad Continental</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS propio -->
+  <script src="script.js"></script>
+</body>
+</html>

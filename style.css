@@ -1,0 +1,175 @@
+/* GENERAL */
+body {
+  font-family: Arial, sans-serif;
+  color: #111;
+}
+
+/* LOGO */
+.logo {
+  width: 190px;
+}
+
+/* BOTON MORADO */
+.btn-morado {
+  background-color: #6f00c9;
+  color: white;
+  border-radius: 25px;
+  padding: 10px 25px;
+  border: none;
+}
+
+.btn-morado:hover {
+  background-color: #4d008d;
+  color: white;
+}
+
+/* BOTON BORDE MORADO */
+.btn-outline-morado {
+  border: 2px solid #6f00c9;
+  color: #6f00c9;
+  border-radius: 25px;
+  padding: 10px 25px;
+}
+
+.btn-outline-morado:hover {
+  background-color: #6f00c9;
+  color: white;
+}
+
+/* TEXTO MORADO */
+.text-morado {
+  color: #6f00c9;
+}
+
+/* FONDO MORADO */
+.bg-morado {
+  background-color: #6f00c9;
+}
+
+/* BANNER */
+.banner-principal {
+  background: linear-gradient(to right, #6f00c9, #2c004d);
+  padding: 70px 0;
+}
+
+/* IMAGEN PRINCIPAL */
+.img-banner {
+  max-height: 360px;
+  object-fit: cover;
+}
+
+/* IMAGENES DE TARJETAS */
+.img-card {
+  height: 210px;
+  object-fit: cover;
+}
+
+/* SECCION OSCURA */
+.seccion-oscura {
+  background-color: #120020;
+}
+
+/* TARJETAS MODALIDAD */
+.modalidad-card {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+/* FORMULARIO */
+.formulario-card {
+  padding: 15px;
+}
+
+/* EFECTO TARJETAS */
+.tarjeta-link {
+  transition: 0.3s;
+}
+
+.tarjeta-link:hover {
+  transform: translateY(-5px);
+}
+
+/* VIDA ESTUDIANTIL */
+.fondo-franjas {
+  background: linear-gradient(to bottom, #6f00c9, #8a19e6);
+  padding: 60px 0;
+}
+
+.vida-box {
+  background-color: #f2f2f2;
+}
+
+.autor-box {
+  background-color: #6f00c9;
+  margin-top: 20px;
+}
+
+/* LOGROS */
+.logro-card {
+  background-color: #f3f3f3;
+  padding: 20px;
+}
+
+.img-logro {
+  width: 90px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* EXPERIENCIA */
+.experiencia {
+  background-color: #6f00c9;
+}
+
+.experiencia-card {
+  background-color: #f4f4f4;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.experiencia-card:hover {
+  transform: translateY(-5px);
+}
+
+/* NOTICIAS */
+.img-noticia {
+  height: 280px;
+  object-fit: cover;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #eeeeee;
+}
+
+.footer h6 {
+  font-weight: bold;
+}
+
+.footer p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .logo {
+    width: 150px;
+  }
+
+  .banner-principal {
+    text-align: center;
+    padding: 45px 0;
+  }
+
+  .img-banner {
+    max-height: 260px;
+  }
+
+  .img-card {
+    height: 180px;
+  }
+
+}
